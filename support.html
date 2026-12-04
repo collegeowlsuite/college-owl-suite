@@ -1,79 +1,183 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Support — College Owl Suite</title>
-<style>
-  :root { --bg:#fff;--fg:#1a1a1a;--muted:#6b7280;--accent:#1d4ed8;--border:#e5e7eb;--card:#f8fafc; }
-  @media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0f172a;--fg:#f1f5f9;--muted:#94a3b8;--accent:#60a5fa;--border:#1e293b;--card:#1e293b;}}
-  :root[data-theme="dark"]{--bg:#0f172a;--fg:#f1f5f9;--muted:#94a3b8;--accent:#60a5fa;--border:#1e293b;--card:#1e293b;}
-  *{box-sizing:border-box;}
-  body{margin:0;background:var(--bg);color:var(--fg);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;font-size:16px;line-height:1.7;padding:2rem 1rem 4rem;}
-  .wrap{max-width:760px;margin:0 auto;}
-  a{color:var(--accent);}
-  h1{font-size:2rem;font-weight:700;margin-bottom:0.25rem;}
-  h2{font-size:1.25rem;font-weight:600;margin-top:2.5rem;}
-  .meta{color:var(--muted);font-size:0.9rem;margin-bottom:2.5rem;}
-  .card{background:var(--card);border:1px solid var(--border);border-radius:12px;padding:1.25rem 1.5rem;margin:0.75rem 0;}
-  .card h3{margin:0 0 0.4rem;font-size:1rem;}
-  .card p{margin:0;color:var(--muted);font-size:0.95rem;}
-  hr{border:none;border-top:1px solid var(--border);margin:2.5rem 0;}
-  .back{display:inline-block;color:var(--accent);text-decoration:none;font-size:0.9rem;margin-bottom:2rem;}
-</style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Support | College Owl Suite</title>
+  <meta name="description" content="Support for College Owl Suite ChatGPT tools.">
+  <link rel="icon" href="/favicon.png" type="image/png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --surface-abyss:  #012624;
+      --surface-trench: #011d1c;
+      --color-snow:   #ffffff;
+      --color-fog:    #bbc7c6;
+      --color-teal:   #00827c;
+      --color-ash:    #333333;
+      --font: 'DM Sans', ui-sans-serif, system-ui, -apple-system, sans-serif;
+      --nav-h: 64px;
+    }
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      background: #f5f7fb;
+      color: #183047;
+      font-family: var(--font);
+      font-size: 16px;
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+    a { color: var(--color-teal); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    ul { padding-left: 1.5em; }
+
+    .topnav {
+      position: fixed;
+      top: 0; left: 0; right: 0;
+      height: var(--nav-h);
+      z-index: 100;
+      display: flex;
+      align-items: center;
+      background: rgba(1,29,28,0.96);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid rgba(0,130,124,0.12);
+    }
+    .container { max-width: 1200px; margin: 0 auto; padding: 0 40px; width: 100%; }
+    .topnav .container { display: flex; align-items: center; justify-content: space-between; }
+    .nav-logo {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-size: 13px;
+      font-weight: 500;
+      color: var(--color-snow);
+      letter-spacing: 1.04px;
+      text-transform: uppercase;
+      text-decoration: none;
+    }
+    .nav-logo-icon { width: 30px; height: 30px; display: block; object-fit: contain; }
+    .nav-links { display: flex; align-items: center; gap: 36px; list-style: none; }
+    .nav-links a {
+      font-size: 12px; font-weight: 500; color: var(--color-snow);
+      letter-spacing: 1.44px; text-transform: uppercase; opacity: 0.75;
+      transition: opacity 0.2s; text-decoration: none;
+    }
+    .nav-links a:hover { opacity: 1; }
+
+    .page-wrap { max-width: 850px; margin: 0 auto; padding: calc(var(--nav-h) + 40px) 24px 60px; }
+    .content-card { background: white; border-radius: 18px; padding: 48px 52px; }
+
+    .page-nav {
+      display: flex; gap: 20px; flex-wrap: wrap;
+      margin-bottom: 28px; padding-bottom: 18px;
+      border-bottom: 1px solid #e8edf2; font-size: 14px;
+    }
+    .page-nav a { color: var(--color-teal); font-weight: 500; }
+
+    .draft-notice {
+      padding: 14px 18px; background: #fff2cb; border-radius: 8px;
+      font-size: 14px; color: #5a4000; margin-bottom: 28px; line-height: 1.5;
+    }
+
+    h1 { font-size: 2rem; font-weight: 400; color: #012624; line-height: 1.2; margin-bottom: 20px; letter-spacing: -0.3px; }
+    h2 { font-size: 1.05rem; font-weight: 500; color: #012624; margin-top: 32px; margin-bottom: 10px; }
+    p { margin-bottom: 14px; }
+    p:last-child { margin-bottom: 0; }
+    ul { margin-bottom: 14px; }
+    li { margin-bottom: 5px; }
+
+    .content-footer { border-top: 1px solid #e8edf2; margin-top: 36px; padding-top: 18px; font-size: 13px; color: #778899; }
+
+    .footer { background: var(--surface-trench); border-top: 1px solid var(--color-ash); padding: 32px 0; }
+    .footer-inner { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 16px; }
+    .footer-brand { font-size: 12px; font-weight: 500; color: var(--color-fog); letter-spacing: 1.44px; text-transform: uppercase; }
+    .footer-links { display: flex; gap: 20px; list-style: none; }
+    .footer-links a { font-size: 12px; color: var(--color-fog); opacity: 0.65; text-decoration: none; transition: opacity 0.2s; }
+    .footer-links a:hover { opacity: 1; }
+    .footer-note { font-size: 12px; color: var(--color-fog); opacity: 0.4; }
+
+    @media (max-width: 640px) {
+      .content-card { padding: 28px 22px; border-radius: 0; }
+      .page-wrap { padding-left: 0; padding-right: 0; }
+      .nav-links { display: none; }
+      .container { padding: 0 20px; }
+      .footer-note { display: none; }
+    }
+  </style>
 </head>
 <body>
-<div class="wrap">
-  <a class="back" href="/">← College Owl Suite</a>
-  <h1>Support</h1>
-  <p class="meta">We're here to help students and parents get the most from College Owl Suite.</p>
 
-  <h2>Contact Us</h2>
-  <div class="card">
-    <h3>Email Support</h3>
-    <p>For questions, feedback, or issues with any of our tools, email us at:<br>
-    <a href="mailto:support@collegeowlsuite.com">support@collegeowlsuite.com</a><br>
-    We aim to respond within 2 business days.</p>
+  <nav class="topnav">
+    <div class="container">
+      <a href="/" class="nav-logo">
+        <img src="/owl-logo.png" alt="College Owl" class="nav-logo-icon">
+        College Owl Suite
+      </a>
+      <ul class="nav-links">
+        <li><a href="/#tools">Tools</a></li>
+        <li><a href="/book">Book</a></li>
+        <li><a href="support.html">Support</a></li>
+        <li><a href="mailto:info@collegeowlsuite.com">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <div class="page-wrap">
+    <div class="content-card">
+
+      <nav class="page-nav">
+        <a href="plugins.html">Tools</a>
+        <a href="support.html">Support</a>
+        <a href="privacy.html">Privacy</a>
+        <a href="terms.html">Terms</a>
+      </nav>
+
+      <h1>Support</h1>
+
+      <p>For help with College Degree Search, College Essay Coach, Supplement Essay Guide, or Summer Planner, email <a href="mailto:info@collegeowlsuite.com">info@collegeowlsuite.com</a>.</p>
+
+      <h2>What to include</h2>
+      <ul>
+        <li>The name of the tool.</li>
+        <li>A brief description of the issue and what you expected to happen.</li>
+        <li>The date and the device or browser you were using, if relevant.</li>
+        <li>A short, anonymised example or screenshot if it helps explain the problem.</li>
+      </ul>
+      <p>Do not send passwords, passport details, student identification numbers, full transcripts, or private information about other people. Remove personal details from screenshots and examples.</p>
+
+      <h2>Incorrect information</h2>
+      <p>If a tool gives an incorrect deadline, requirement, fee, or programme detail, please include the relevant official university page so the issue can be investigated. Always rely on the university's current official information for application decisions.</p>
+
+      <h2>Account and platform issues</h2>
+      <p>For ChatGPT sign-in, account, billing, or platform issues, use <a href="https://help.openai.com/" target="_blank" rel="noopener">OpenAI's Help Centre</a>. College Owl Suite cannot access or change your ChatGPT account.</p>
+
+      <h2>Privacy requests</h2>
+      <p>Email the same address with the subject "Privacy request". Do not send identity documents unless a suitable verification process has been agreed.</p>
+
+      <div class="content-footer">
+        College Owl Suite &middot; John Fraser Georgie &middot; <a href="mailto:info@collegeowlsuite.com">info@collegeowlsuite.com</a>
+      </div>
+
+    </div>
   </div>
 
-  <h2>Our Tools</h2>
-  <div class="card">
-    <h3>Summer Planner</h3>
-    <p>Helps high school students build a 6-week summer plan around project ideas, volunteering, and interest development.</p>
-  </div>
-  <div class="card">
-    <h3>College Degree Search</h3>
-    <p>Returns a structured table of universities by major and country, with entry requirements, deadlines, and tuition.</p>
-  </div>
-  <div class="card">
-    <h3>College Essay Coach</h3>
-    <p>Guides students through writing authentic, compelling Common App personal statements.</p>
-  </div>
-  <div class="card">
-    <h3>College Specific Supplement Essay Guide</h3>
-    <p>Researches each college's programs and helps students write specific "Why Us" and "Why Major" essays.</p>
-  </div>
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-inner">
+        <span class="footer-brand">College Owl Suite</span>
+        <ul class="footer-links">
+          <li><a href="support.html">Support</a></li>
+          <li><a href="privacy.html">Privacy</a></li>
+          <li><a href="terms.html">Terms</a></li>
+        </ul>
+        <span class="footer-note">Built for ambitious students everywhere.</span>
+      </div>
+    </div>
+  </footer>
 
-  <h2>Frequently Asked Questions</h2>
-  <div class="card">
-    <h3>Do I need to pay to use these tools?</h3>
-    <p>The tools are free to access. You will need a free ChatGPT or Claude account to use them.</p>
-  </div>
-  <div class="card">
-    <h3>Can I trust the university information from College Degree Search?</h3>
-    <p>The tool pulls from official sources, but university requirements change frequently. Always verify deadlines and entry requirements directly with the university before applying.</p>
-  </div>
-  <div class="card">
-    <h3>Is it okay to use the essay tools for my college applications?</h3>
-    <p>These tools are designed to help you develop and express your own ideas — not write your essay for you. The final essay must be your authentic work. Check your target institution's AI policy before submitting.</p>
-  </div>
-  <div class="card">
-    <h3>Who made College Owl Suite?</h3>
-    <p>College Owl Suite was created by John Fraser Georgie, an international college counselor, to help students worldwide access quality college guidance.</p>
-  </div>
-
-  <hr>
-  <p style="color:var(--muted);font-size:0.85rem;">© 2025 College Owl Suite · <a href="/privacy">Privacy Policy</a> · <a href="/terms">Terms of Service</a></p>
-</div>
 </body>
 </html>

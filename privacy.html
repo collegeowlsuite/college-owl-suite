@@ -1,68 +1,177 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Privacy Policy — College Owl Suite</title>
-<style>
-  :root { --bg:#fff;--fg:#1a1a1a;--muted:#6b7280;--accent:#1d4ed8;--border:#e5e7eb; }
-  @media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0f172a;--fg:#f1f5f9;--muted:#94a3b8;--accent:#60a5fa;--border:#1e293b;}}
-  :root[data-theme="dark"]{--bg:#0f172a;--fg:#f1f5f9;--muted:#94a3b8;--accent:#60a5fa;--border:#1e293b;}
-  *{box-sizing:border-box;}
-  body{margin:0;background:var(--bg);color:var(--fg);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;font-size:16px;line-height:1.7;padding:2rem 1rem 4rem;}
-  .wrap{max-width:760px;margin:0 auto;}
-  a{color:var(--accent);}
-  h1{font-size:2rem;font-weight:700;margin-bottom:0.25rem;}
-  h2{font-size:1.25rem;font-weight:600;margin-top:2rem;}
-  .meta{color:var(--muted);font-size:0.9rem;margin-bottom:2.5rem;}
-  hr{border:none;border-top:1px solid var(--border);margin:2rem 0;}
-  .back{display:inline-block;color:var(--accent);text-decoration:none;font-size:0.9rem;margin-bottom:2rem;}
-</style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Privacy Policy | College Owl Suite</title>
+  <meta name="description" content="Privacy policy for College Owl Suite ChatGPT tools.">
+  <link rel="icon" href="/favicon.png" type="image/png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --surface-abyss:  #012624;
+      --surface-trench: #011d1c;
+      --color-snow:   #ffffff;
+      --color-fog:    #bbc7c6;
+      --color-teal:   #00827c;
+      --color-ash:    #333333;
+      --font: 'DM Sans', ui-sans-serif, system-ui, -apple-system, sans-serif;
+      --nav-h: 64px;
+    }
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      background: #f5f7fb;
+      color: #183047;
+      font-family: var(--font);
+      font-size: 16px;
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+    a { color: var(--color-teal); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+
+    .topnav {
+      position: fixed; top: 0; left: 0; right: 0; height: var(--nav-h); z-index: 100;
+      display: flex; align-items: center;
+      background: rgba(1,29,28,0.96);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid rgba(0,130,124,0.12);
+    }
+    .container { max-width: 1200px; margin: 0 auto; padding: 0 40px; width: 100%; }
+    .topnav .container { display: flex; align-items: center; justify-content: space-between; }
+    .nav-logo {
+      display: flex; align-items: center; gap: 10px;
+      font-size: 13px; font-weight: 500; color: var(--color-snow);
+      letter-spacing: 1.04px; text-transform: uppercase; text-decoration: none;
+    }
+    .nav-logo-icon { width: 30px; height: 30px; display: block; object-fit: contain; }
+    .nav-links { display: flex; align-items: center; gap: 36px; list-style: none; }
+    .nav-links a {
+      font-size: 12px; font-weight: 500; color: var(--color-snow);
+      letter-spacing: 1.44px; text-transform: uppercase; opacity: 0.75;
+      transition: opacity 0.2s; text-decoration: none;
+    }
+    .nav-links a:hover { opacity: 1; }
+
+    .page-wrap { max-width: 850px; margin: 0 auto; padding: calc(var(--nav-h) + 40px) 24px 60px; }
+    .content-card { background: white; border-radius: 18px; padding: 48px 52px; }
+
+    .page-nav {
+      display: flex; gap: 20px; flex-wrap: wrap;
+      margin-bottom: 28px; padding-bottom: 18px;
+      border-bottom: 1px solid #e8edf2; font-size: 14px;
+    }
+    .page-nav a { color: var(--color-teal); font-weight: 500; }
+
+    .draft-notice {
+      padding: 14px 18px; background: #fff2cb; border-radius: 8px;
+      font-size: 14px; color: #5a4000; margin-bottom: 28px; line-height: 1.5;
+    }
+
+    h1 { font-size: 2rem; font-weight: 400; color: #012624; line-height: 1.2; margin-bottom: 20px; letter-spacing: -0.3px; }
+    h2 { font-size: 1.05rem; font-weight: 500; color: #012624; margin-top: 32px; margin-bottom: 10px; }
+    p { margin-bottom: 14px; }
+    p:last-child { margin-bottom: 0; }
+
+    .content-footer { border-top: 1px solid #e8edf2; margin-top: 36px; padding-top: 18px; font-size: 13px; color: #778899; }
+
+    .footer { background: var(--surface-trench); border-top: 1px solid var(--color-ash); padding: 32px 0; }
+    .footer-inner { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 16px; }
+    .footer-brand { font-size: 12px; font-weight: 500; color: var(--color-fog); letter-spacing: 1.44px; text-transform: uppercase; }
+    .footer-links { display: flex; gap: 20px; list-style: none; }
+    .footer-links a { font-size: 12px; color: var(--color-fog); opacity: 0.65; text-decoration: none; transition: opacity 0.2s; }
+    .footer-links a:hover { opacity: 1; }
+    .footer-note { font-size: 12px; color: var(--color-fog); opacity: 0.4; }
+
+    @media (max-width: 640px) {
+      .content-card { padding: 28px 22px; border-radius: 0; }
+      .page-wrap { padding-left: 0; padding-right: 0; }
+      .nav-links { display: none; }
+      .container { padding: 0 20px; }
+      .footer-note { display: none; }
+    }
+  </style>
 </head>
 <body>
-<div class="wrap">
-  <a class="back" href="/">← College Owl Suite</a>
-  <h1>Privacy Policy</h1>
-  <p class="meta">Last updated: November 23, 2025</p>
 
-  <p>College Owl Suite ("we", "us", or "our") operates the College Owl Suite tools and plugins, including Summer Planner, College Degree Search, College Essay Coach, and College Specific Supplement Essay Guide. This policy explains how we handle information when you use our tools.</p>
+  <nav class="topnav">
+    <div class="container">
+      <a href="/" class="nav-logo">
+        <img src="/owl-logo.png" alt="College Owl" class="nav-logo-icon">
+        College Owl Suite
+      </a>
+      <ul class="nav-links">
+        <li><a href="/#tools">Tools</a></li>
+        <li><a href="/book">Book</a></li>
+        <li><a href="support.html">Support</a></li>
+        <li><a href="mailto:info@collegeowlsuite.com">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
 
-  <h2>Information We Collect</h2>
-  <p>When you interact with our AI-powered tools, we may process:</p>
-  <ul>
-    <li>Queries and inputs you provide during a session (grade level, subject interests, location as city/country — never a home address)</li>
-    <li>Essay content you share with the College Essay Coach or Supplement Essay Guide</li>
-    <li>Academic information such as intended major, curriculum type, or SAT scores you voluntarily provide</li>
-  </ul>
-  <p>We do not require account registration and do not collect names, email addresses, or personal identifiers to use our tools.</p>
+  <div class="page-wrap">
+    <div class="content-card">
 
-  <h2>How We Use Information</h2>
-  <p>Information you provide is used solely to generate responses within your current session. We do not use your inputs to train AI models, and we do not sell or share your data with third parties for marketing purposes.</p>
+      <nav class="page-nav">
+        <a href="plugins.html">Tools</a>
+        <a href="support.html">Support</a>
+        <a href="privacy.html">Privacy</a>
+        <a href="terms.html">Terms</a>
+      </nav>
 
-  <h2>Children's Privacy</h2>
-  <p>Our tools are designed for high school students (approximately ages 14–18). We do not knowingly collect personal information from children under 13. If you believe a child under 13 has submitted personal information through our tools, please contact us at <a href="mailto:support@collegeowlsuite.com">support@collegeowlsuite.com</a> so we can delete it.</p>
+      <h1>Privacy Policy</h1>
 
-  <h2>Third-Party AI Platforms</h2>
-  <p>Our tools are delivered through third-party AI platforms including OpenAI (ChatGPT) and Anthropic (Claude). Your interactions are also subject to those platforms' own privacy policies:</p>
-  <ul>
-    <li><a href="https://openai.com/privacy" target="_blank" rel="noopener">OpenAI Privacy Policy</a></li>
-    <li><a href="https://www.anthropic.com/privacy" target="_blank" rel="noopener">Anthropic Privacy Policy</a></li>
-  </ul>
+      <p><strong>Effective date: 4 December 2026</strong></p>
 
-  <h2>Data Security</h2>
-  <p>Our MCP servers are hosted on Cloudflare Workers, which provides enterprise-grade security infrastructure.</p>
+      <p>This policy covers the four instruction-based College Owl Suite plugins used within ChatGPT: College Degree Search, College Essay Coach, Supplement Essay Guide, and Summer Planner. The publisher is John Fraser Georgie. Privacy contact: <a href="mailto:info@collegeowlsuite.com">info@collegeowlsuite.com</a>.</p>
 
-  <h2>Your Rights</h2>
-  <p>Because we do not create user accounts or store personal data beyond your active session, there is generally no persistent data to access, correct, or delete. If you have questions, please contact us.</p>
+      <h2>Information entered in ChatGPT</h2>
+      <p>The publisher does not receive or store your conversations, essays, uploaded files, or other personal information entered in these plugins through a separate College Owl Suite server. These plugin versions do not include a publisher-operated MCP server or external data-collection integration.</p>
+      <p>This does not mean that your information is never stored or processed. ChatGPT is provided by OpenAI. OpenAI handles information you enter in ChatGPT under its applicable policies, your account settings, and any relevant organisation arrangements. Read <a href="https://openai.com/policies/privacy-policy/" target="_blank" rel="noopener">OpenAI's Privacy Policy</a> and the regional policy linked from that page.</p>
 
-  <h2>Changes to This Policy</h2>
-  <p>We may update this privacy policy from time to time. The "Last updated" date at the top reflects any changes.</p>
+      <h2>Contacting support</h2>
+      <p>If you email us, we receive your email address and anything you choose to include in your message. Avoid sending sensitive student information. The handling of those emails is separate from your use of the plugins in ChatGPT.</p>
+      <p>Support emails sent to info@collegeowlsuite.com are handled through Gmail, provided by Google. John Fraser Georgie is the only person with access to the support inbox. Google processes emails as the email service provider.</p>
+      <p>Resolved support emails are deleted 12 months after resolution unless a legal obligation requires longer retention.</p>
+      <p>Support messages are used to answer support and privacy requests and to help the publisher understand which tools people ask about, how they use them, and what needs improvement. These insights come from information people voluntarily provide by email, not from access to their private ChatGPT conversations. Support emails are not used for marketing or shared with other organisations beyond Google as the email service provider.</p>
+      <p>You can request deletion of support correspondence by emailing info@collegeowlsuite.com. Requests are handled by John Fraser Georgie. This does not delete information from ChatGPT or change OpenAI's retention practices.</p>
 
-  <h2>Contact</h2>
-  <p>For privacy questions, contact us at <a href="mailto:support@collegeowlsuite.com">support@collegeowlsuite.com</a>.</p>
+      <h2>Privacy requests</h2>
+      <p>Contact info@collegeowlsuite.com about information you have sent directly to the publisher. To manage or request deletion of information held in ChatGPT, use OpenAI's available account controls or privacy request channels. The publisher cannot delete information from your ChatGPT account on your behalf.</p>
 
-  <hr>
-  <p style="color:var(--muted);font-size:0.85rem;">© 2025 College Owl Suite. All rights reserved. · <a href="/terms">Terms of Service</a> · <a href="/support">Support</a></p>
-</div>
+      <h2>External websites and services</h2>
+      <p>Following a link to a university, opportunity provider, or another website takes you to a separate service with its own privacy practices. ChatGPT features such as web browsing are governed by the applicable platform arrangements.</p>
+
+      <h2>Scope of this policy</h2>
+      <p>This policy does not cover separate Cloudflare MCP endpoints, Claude integrations, book purchases, or the hosting and analytics practices of collegeowlsuite.com. Any such services need their own accurate disclosures. Removing a website link does not disable a server.</p>
+
+      <h2>Changes</h2>
+      <p>Any changes to this policy will be shown on this page with an updated effective date.</p>
+
+      <div class="content-footer">
+        College Owl Suite &middot; John Fraser Georgie &middot; <a href="mailto:info@collegeowlsuite.com">info@collegeowlsuite.com</a>
+      </div>
+
+    </div>
+  </div>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-inner">
+        <span class="footer-brand">College Owl Suite</span>
+        <ul class="footer-links">
+          <li><a href="support.html">Support</a></li>
+          <li><a href="privacy.html">Privacy</a></li>
+          <li><a href="terms.html">Terms</a></li>
+        </ul>
+        <span class="footer-note">Built for ambitious students everywhere.</span>
+      </div>
+    </div>
+  </footer>
+
 </body>
 </html>
